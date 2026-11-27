@@ -1,0 +1,35 @@
+{
+  "edition": "제28차 자격 학점인정 기준",
+  "gazette": "국가평생교육진흥원 고시 제2025-02호",
+  "effectiveDate": "2025-12-15",
+  "rules": {
+    "maxQualifications": {
+      "bachelor": 3,
+      "associate": 2,
+      "bachelorOtherMajor": 1,
+      "associateOtherMajor": 1
+    },
+    "unlinkedMajorMax": 1,
+    "sameDutyDefinition": ["대분류", "중분류", "직무번호"],
+    "sameDutyMax": 1,
+    "sameQualificationAcrossAllDegreeProgramsMax": 1,
+    "linkedCreditType": "전공필수",
+    "unlinkedCreditType": "일반선택",
+    "generalEducationCreditAllowed": false,
+    "plannedQualificationCountsAsEarnedCredit": false
+  },
+  "notes": [
+    "제28차 고시는 2025년 12월 15일부터 시행한다.",
+    "괄호 안 학점은 2009년 3월 1일 이전 취득 자격에 적용되는 학점이다.",
+    "별표(▴) 자격은 국가공인민간자격으로 공인 유효기간 확인이 필요하다.",
+    "폐지 표시 자격은 취득 시기와 경과 규정을 별도로 확인해야 한다.",
+    "자격 학점인정은 최종 합격 후 발급된 자격증 및 학점인정 신청 심사를 거쳐 확정된다."
+  ],
+  "source": "제28차 자격 학점인정 기준 고시.pdf",
+  "sourcePages": {
+    "gradeRules": "PDF 13~18쪽",
+    "qualificationTable": "PDF 19~69쪽",
+    "majorCrossReference": "PDF 70~83쪽",
+    "privateQualificationValidity": "PDF 84~85쪽"
+  }
+}
